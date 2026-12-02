@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyloc – Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Keyloc parola yöneticisinin gizlilik politikası. Privacy policy of the Keyloc password manager.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="./">KEY<span>LOC</span></a>
+    <nav><a href="#tr">Türkçe</a> · <a href="#en">English</a></nav>
+  </header>
+
+  <!-- ============================ TÜRKÇE ============================ -->
+  <article id="tr" lang="tr">
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">Yürürlük tarihi: 2 Aralık 2026 · Uygulama: Keyloc (com.keyloc.app)</p>
+
+    <div class="summary">
+      <strong>Kısaca:</strong> Keyloc'un sunucusu yok, hesap açtırmaz ve senden hiçbir veri toplamaz.
+      Kasan yalnızca cihazında, şifreli olarak durur. İnternete yalnızca senin açtığın iki özellik çıkar:
+      kendi Google Drive'ına şifreli yedek ve parola sızıntı kontrolü. Reklam, analiz ve takip yoktur.
+    </div>
+
+    <h2>1. Kasandaki veriler</h2>
+    <p>Kaydettiğin parolalar, notlar, kartlar, iki adımlı doğrulama kodları ve diğer kayıtlar yalnızca cihazında saklanır.
+      Kasa, ana parolandan Argon2id ile türetilen bir anahtarla XChaCha20-Poly1305 kullanılarak şifrelenir.
+      Ana parolan hiçbir yere gönderilmez ve geliştirici dahil kimse onu göremez. Keyloc'un kendine ait bir sunucusu
+      ya da kullanıcı hesabı sistemi yoktur; bu nedenle verilerin bize hiç ulaşmaz.</p>
+
+    <h2>2. Toplamadığımız veriler</h2>
+    <p>Keyloc reklam, analiz, kullanım istatistiği, çökme raporu veya takip araçları içermez. Kişisel bilgi, cihaz kimliği,
+      konum ya da kişi listesi toplamaz, satmaz ve üçüncü taraflarla paylaşmaz.</p>
+
+    <h2>3. İsteğe bağlı Google Drive yedeği</h2>
+    <p>Ayarlar'dan "Google Drive'a otomatik yedekle"yi açarsan:</p>
+    <ul>
+      <li>Google hesabınla giriş yaparsın. Keyloc yalnızca <code>drive.file</code> iznini ister; bu izinle
+        <em>yalnızca Keyloc'un oluşturduğu dosyaları</em> görebilir ve değiştirebilir. Drive'ındaki diğer dosyalara erişemez.</li>
+      <li>Yedek dosyaları kasanla aynı şifrelemeyle şifrelenmiş olarak <em>senin</em> Drive'ına yüklenir.
+        Google da geliştirici de bu dosyaların içeriğini okuyamaz.</li>
+      <li>Google'ın verdiği oturum bilgisi ve hesabının e-posta adresi yalnızca cihazında, bağlantıyı göstermek ve
+        yedeği yüklemek için kullanılır; bize gönderilmez.</li>
+      <li>Bağlantıyı istediğin an uygulamadan kesebilir ya da
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden iznini geri alabilirsin.
+        Yedek dosyalarını Drive'ından silebilirsin.</li>
+    </ul>
+    <p>Keyloc'un Google API'lerinden aldığı bilgileri kullanımı, sınırlı kullanım şartları dahil
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>'ye uygundur.
+      Bu bilgiler yalnızca yedekleme ve geri yükleme için kullanılır; başka bir amaçla kullanılmaz, aktarılmaz ve reklam için kullanılmaz.</p>
+
+    <h2>4. Parola sızıntı kontrolü</h2>
+    <p>Yalnızca sen başlattığında çalışır. Parolanın SHA-1 özetinin <em>ilk 5 karakteri</em>
+      Have I Been Pwned hizmetine (<code>api.pwnedpasswords.com</code>) gönderilir. Eşleşme kontrolü cihazında yapılır
+      (k-anonimlik), trafik boyutunu gizlemek için dolgu (padding) kullanılır. Parolanın kendisi veya tam özeti asla gönderilmez.
+      Her internet isteğinde olduğu gibi bu hizmet IP adresini görebilir.</p>
+
+    <h2>5. Cihaz izinleri</h2>
+    <ul>
+      <li><strong>Kamera:</strong> Yalnızca iki adımlı doğrulama QR kodlarını okumak için, sen açtığında kullanılır.
+        Görüntü cihazda işlenir, kaydedilmez ve gönderilmez.</li>
+      <li><strong>Parmak izi / yüz tanıma:</strong> Kilit açma işletim sistemi tarafından yapılır.
+        Keyloc biyometrik verilerine hiçbir zaman erişmez; yalnızca doğrulamanın başarılı olup olmadığını öğrenir.</li>
+      <li><strong>Otomatik doldurma hizmeti:</strong> Etkinleştirirsen Android, giriş formlarının yapısını (ör. uygulama
+        paket adı veya site adresi) eşleşen kaydı önermek için cihazdaki Keyloc'a iletir. Bu bilgi cihazda işlenir ve saklanmaz.</li>
+      <li><strong>İnternet:</strong> Yalnızca 3. ve 4. maddedeki özellikler için kullanılır.</li>
+    </ul>
+
+    <h2>6. Pano, ekran görüntüsü ve dosyalar</h2>
+    <p>Kopyaladığın parolalar, ayarladığın süre sonunda panodan otomatik silinebilir. Uygulama ekran görüntüsü alınmasını
+      engelleyebilir. Elle aldığın şifreli yedekler ve dışa aktardığın dosyalar yalnızca seçtiğin yere kaydedilir.</p>
+
+    <h2>7. Geliştirici destekli kurtarma</h2>
+    <p>Ana parolanı ve diğer kurtarma yollarını kaybedersen, uygulama sana bir "istek kodu" gösterebilir. Bu kod kasanın içeriğini
+      ya da parolanı içermez. Kodu kendi isteğinle geliştiriciye gönderirsen, geliştirici yalnızca o cihazdaki o kasayı bir kez
+      açabilen bir yanıt kodu üretir. Bu süreçte geliştiriciye yalnızca senin gönderdiğin istek kodu ve iletişim bilgilerin
+      (ör. e-posta adresin) ulaşır; bunlar yalnızca talebini yanıtlamak için kullanılır.</p>
+
+    <h2>8. Verilerin silinmesi</h2>
+    <p>Kasan cihazında durduğu için onu tamamen silmek için uygulamayı kaldırman yeterlidir. Drive yedeklerini Google Drive'ından
+      silebilirsin. Elimizde senin hakkında silinecek bir kayıt bulunmaz; bize gönderdiğin bir e-postanın silinmesini istersen yazman yeterli.</p>
+
+    <h2>9. Çocuklar</h2>
+    <p>Keyloc 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+
+    <h2>10. Değişiklikler</h2>
+    <p>Bu politika değişirse güncel hali bu sayfada, yeni yürürlük tarihiyle yayımlanır.</p>
+
+    <h2>11. İletişim</h2>
+    <p>Sorular için: <a href="mailto:cenkkarakol@gmail.com">cenkkarakol@gmail.com</a></p>
+  </article>
+
+  <hr>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <article id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 2 December 2026 · App: Keyloc (com.keyloc.app)</p>
+
+    <div class="summary">
+      <strong>In short:</strong> Keyloc has no servers, requires no account and collects no data from you.
+      Your vault stays encrypted on your device. Only two features you turn on yourself reach the internet:
+      an encrypted backup to your own Google Drive and the breached-password check. No ads, analytics or tracking.
+    </div>
+
+    <h2>1. Your vault</h2>
+    <p>The passwords, notes, cards, two-factor codes and other items you save are stored only on your device. The vault is
+      encrypted with XChaCha20-Poly1305 using a key derived from your master password with Argon2id. Your master password
+      never leaves the device and nobody, including the developer, can see it. Keyloc has no server or user-account system
+      of its own, so your data never reaches us.</p>
+
+    <h2>2. What we do not collect</h2>
+    <p>Keyloc contains no advertising, analytics, usage statistics, crash reporting or tracking tools. It does not collect,
+      sell or share personal information, device identifiers, location or contacts.</p>
+
+    <h2>3. Optional Google Drive backup</h2>
+    <p>If you turn on "Back up to Google Drive automatically" in Settings:</p>
+    <ul>
+      <li>You sign in with your Google account. Keyloc requests only the <code>drive.file</code> scope, which lets it see and
+        change <em>only the files Keyloc itself creates</em>. It cannot access your other Drive files.</li>
+      <li>Backup files are uploaded to <em>your</em> Drive encrypted with the same encryption as your vault.
+        Neither Google nor the developer can read their contents.</li>
+      <li>The sign-in token and your account's email address are used only on your device to show the connection and upload
+        backups; they are not sent to us.</li>
+      <li>You can disconnect at any time in the app or revoke access at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete the backup files from your Drive.</li>
+    </ul>
+    <p>Keyloc's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. This information is used only to back up and restore your vault; it is not
+      used for any other purpose, transferred, or used for advertising.</p>
+
+    <h2>4. Breached-password check</h2>
+    <p>Runs only when you start it. Only the <em>first 5 characters</em> of the SHA-1 hash of a password are sent to the
+      Have I Been Pwned service (<code>api.pwnedpasswords.com</code>); the match is made on your device (k-anonymity) and
+      response padding hides the traffic size. Your password or its full hash is never sent. As with any internet request,
+      the service can see your IP address.</p>
+
+    <h2>5. Device permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> used only when you choose to scan a two-factor QR code. Images are processed on the device and never stored or sent.</li>
+      <li><strong>Fingerprint / face unlock:</strong> handled by the operating system. Keyloc never accesses biometric data; it only learns whether the check succeeded.</li>
+      <li><strong>Autofill service:</strong> if you enable it, Android passes the structure of login forms (such as the app package name or website address) to Keyloc on your device so it can suggest a matching item. This is processed on the device and not stored.</li>
+      <li><strong>Internet:</strong> used only for the features in sections 3 and 4.</li>
+    </ul>
+
+    <h2>6. Clipboard, screenshots and files</h2>
+    <p>Copied passwords can be cleared from the clipboard automatically after the time you set. The app can block screenshots.
+      Encrypted backups you make manually and files you export are saved only where you choose.</p>
+
+    <h2>7. Developer-assisted recovery</h2>
+    <p>If you lose your master password and other recovery options, the app can show you a "request code". It contains neither
+      your vault contents nor your password. If you choose to send it to the developer, the developer produces a response code
+      that can unlock only that vault on that device, once. In this process the developer receives only the request code and
+      the contact details you send (such as your email address), used solely to answer your request.</p>
+
+    <h2>8. Deleting your data</h2>
+    <p>Because your vault lives on your device, uninstalling the app deletes it completely. You can delete Drive backups from
+      your Google Drive. We hold no records about you; if you want an email you sent us deleted, just ask.</p>
+
+    <h2>9. Children</h2>
+    <p>Keyloc is not directed at children under 13 and does not knowingly collect data from children.</p>
+
+    <h2>10. Changes</h2>
+    <p>If this policy changes, the current version will be published on this page with a new effective date.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions: <a href="mailto:cenkkarakol@gmail.com">cenkkarakol@gmail.com</a></p>
+  </article>
+</main>
+</body>
+</html>
